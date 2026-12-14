@@ -1,0 +1,12 @@
+Chapter 2
+
+* What is npm ?
+- npm is a package manager for JavaScript programming language. It is the default package manager for the JavaScript runtime environment Node.js. It consists of a command line client, also called npm, and an online database of public and paid-for private packages, called the npm registry.
+
+* Two types of dependency
+- Dev = use in development time only.
+- Normal = use in production time also.
+
+~ & ^ two type of versioning in npm 
+~ (Tilde) - It will install the latest patch version of the package. For example, if you specify a version like `~1.2.3`, it will install any version that is greater than or equal to `1.2.3` but less than `1.3.0`. So, it will install `1.2.4`, `1.2.5`, etc., but not `1.3.0`.
+^ (Caret) - It will install the latest minor version of the package. For example, if you specify a version like `^1.2.3`, it will install any version that is greater than or equal to `1.2.3` but less than `2.0.0`. So, it will install `1.3.0`, `1.4.0`, etc., but not `2.0.0`.  
